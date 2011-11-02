@@ -6,9 +6,11 @@
 
 `/api/v1/entries/user/<USERID>.json`
 
+* `USERID`: Die Benutzer-ID, z. B. `257` 
+
 ### GET-Parameter
 
-`limit` - Anzahl der Einträge begrenzen (Default: alle Einträge)
+* `limit` - Anzahl der Einträge begrenzen (Default: alle Einträge)
 
 ### Beispielausgabe
 
