@@ -1,6 +1,6 @@
 # API-Dokumentation
 
-Wir bieten für den Winterpokal ein HTTP-API an.
+Wir bieten für den Winterpokal auf MTB-News.de und Rennrad-News.de ein HTTP-API an.
 
 Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge anzulegen.
 
