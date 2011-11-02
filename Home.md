@@ -11,7 +11,9 @@ Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge a
 
 ## Authentifizierung
 
-Die Authentifizierung geschieht über ein Token, welches im HTTP-Request-Header mitgeschickt werden muss. 
+Die Authentifizierung geschieht über ein Token, welches in HTTP-Request-Headerdaten mitgeschickt werden muss. 
+
+Der Request-Header für das Token lautet `api-token`.
 
 Ohne dieses Token können keine API-Funktionen benutzt werden.
 
@@ -25,7 +27,7 @@ Die API-Tokens können hier verwaltet werden: http://winterpokal.mtb-news.de/api
 
 **curl**-Command-Line-Tool:
 
-    curl -H 'api_token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG' http://winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
+    curl -H 'api-token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG' http://winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
 
 **PHP**-Beispielskript:
 
@@ -37,7 +39,7 @@ Die API-Tokens können hier verwaltet werden: http://winterpokal.mtb-news.de/api
     curl_setopt(
         $c,
         CURLOPT_HTTPHEADER,
-        array('api_token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG')
+        array('api-token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG')
     );
 
     // store the response body into a variable instead of directly printing it
