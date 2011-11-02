@@ -91,7 +91,7 @@ Gültige Werte:
 * ***date***: `YYYY-MM-DD`, z. B. `2011-11-07`. Wertebereich siehe [Regeln](http://winterpokal.mtb-news.de/pages/rules)
 * ***duration***: Dauer in Minuten, ganzzahlig zwischen `0` und `1440`
 * ***vertical_metres***: Höhenmeter, ganzzahlig. Wird bei alternativen Sportarten verworfen.
-* ***description***: Freitext-Beschreibungsfeld, maximal 1000 Zeichen
+* ***description***: Freitext-Beschreibungsfeld, maximal 250 Zeichen
 
 ### Beispielausgabe
 
