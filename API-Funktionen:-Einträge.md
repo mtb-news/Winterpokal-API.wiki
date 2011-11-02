@@ -42,7 +42,7 @@ Im Response wird die ID des erzeugten Eintrags geliefert.
         }
     }
 
-Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert `ERROR` geliefert und in ***messages*** eine Liste der Fehler. Beispiel:
+Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert `ERROR` und in ***messages*** eine Liste der Fehler. Beispiel:
 
     {
         "status": "ERROR",
