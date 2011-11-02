@@ -102,7 +102,7 @@ Im Response wird die ID des erzeugten Eintrags geliefert.
         "messages": [],
         "data": {
             "entry": {
-                "id": 2462383,
+                "id": 2462383
             }
         }
     }
@@ -118,9 +118,5 @@ Wenn die Daten des Eintrags ungültig sind, wird im Feld ***status*** `ERROR` ge
             "date": "Invalid date",
             "description": "Invalid description"
         },
-        "data": {
-            "entry": {
-                "id": 2462383,
-            }
-        }
+        "data": null
     }
