@@ -1,3 +1,5 @@
+# API Funktionen: Einträge 
+
 ## Neuen Eintrag erstellen
 
 ### URL
