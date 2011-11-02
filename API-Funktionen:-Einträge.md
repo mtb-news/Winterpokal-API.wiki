@@ -1,14 +1,14 @@
-# Neuen Eintrag erstellen
+## Neuen Eintrag erstellen
 
-## URL
+### URL
 
 `/api/v1/entries/add.json`
 
-## GET-Parameter
+### GET-Parameter
 
 n/a
 
-## POST-Daten
+### POST-Daten
 
     {
         "category": "radfahren",
@@ -26,7 +26,7 @@ Gültige Werte:
 * ***vertical_metres***: Höhenmeter, ganzzahlig. Wird bei alternativen Sportarten verworfen.
 * ***description***: Freitext-Beschreibungsfeld, maximal 250 Zeichen
 
-## Beispielausgabe
+### Beispielausgabe
 
 Im Response wird die ID des erzeugten Eintrags geliefert.
 
@@ -53,23 +53,23 @@ Wenn die Daten des Eintrags ungültig sind, wird im Feld ***status*** `ERROR` ge
         "data": null
     }
 
-# Meine Einträge abrufen
+## Meine Einträge abrufen
 
 TODO
 
 # Einträge eines bestimmten Users abrufen
 
-## URL
+### URL
 
 `/api/v1/entries/user/<USERID>.json`
 
 * `USERID`: Die Benutzer-ID, z. B. `257` 
 
-## GET-Parameter
+### GET-Parameter
 
 * `limit` - Anzahl der Einträge begrenzen (Default: alle Einträge)
 
-## Beispielausgabe
+### Beispielausgabe
 
     {
         "status": "OK",
