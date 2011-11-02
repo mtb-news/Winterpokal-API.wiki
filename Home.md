@@ -4,6 +4,10 @@ Wir bieten für den Winterpokal ein HTTP-API an.
 
 Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge anzulegen.
 
+## API-Funktionen
+
+* [Winterpokal-Einträge](https://github.com/mtb-news/Winterpokal-API/wiki/Eintr%C3%A4ge)
+
 ## Authentifizierung
 
 Die Authentifizierung geschieht momentan über ein Token, welches im HTTP-Request-Header mitgeschickt werden muss. 
