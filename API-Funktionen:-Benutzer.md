@@ -11,3 +11,23 @@
 n/a
 
 ### Beispielausgabe
+
+    {
+        "status": "OK",
+        "messages": [],
+        "data": {
+            "user": {
+                "id": "257",
+                "name": "rik",
+                "entries": "11",
+                "points": "39",
+                "duration": "2238",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+            },
+            "Team": {
+                "id": "581",
+                "name": "Test123",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/581"
+            }
+        }
+    }
