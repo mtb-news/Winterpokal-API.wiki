@@ -1,4 +1,6 @@
-# Benutzerinformationen abrufen
+# API Funktionen: Benutzer
+
+## Benutzerinformationen abrufen
 
 ### URL
 
