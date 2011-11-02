@@ -1,6 +1,6 @@
-## Meine Einträge
+## Meine Einträge abrufen
 
-## Einträge eines bestimmten Users
+## Einträge eines bestimmten Users abrufen
 
 ### URL
 
