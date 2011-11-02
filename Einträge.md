@@ -6,9 +6,9 @@
 
 ### URL
 
-`/entries/user/<USERID>.json`
+`/api/v1/entries/user/<USERID>.json`
 
-### Parameter
+### GET-Parameter
 
 `limit` - Anzahl der Einträge begrenzen (Default: alle Einträge)
 
