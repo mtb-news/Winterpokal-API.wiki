@@ -112,11 +112,10 @@ Wenn die Daten des Eintrags ungültig sind, wird im Feld ***status*** `ERROR` ge
     {
         "status": "ERROR",
         "messages": {
-            "category": "Invalid category",
-            "duration": "Invalid duration",
-            "vertical_metres": "Invalid vertical metres",
-            "date": "Invalid date",
-            "description": "Invalid description"
+            "dateline": "Datum des Eintrags darf nicht in der Zukunft liegen",
+            "duration": "Dauer der Einheit muss zwischen 1 und 1440 Minuten liegen",
+            "category": "Bitte Sportart auswählen",
+            "notes": "Maximale Länge: 250 Zeichen"
         },
         "data": null
     }
