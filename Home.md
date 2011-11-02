@@ -11,7 +11,7 @@ Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge a
 
 ## Authentifizierung
 
-Die Authentifizierung geschieht über ein Token, welches in HTTP-Request-Headerdaten mitgeschickt werden muss. 
+Die Authentifizierung geschieht über ein Token, welches in den Headerdaten des HTTP-Requests mitgeschickt werden muss. 
 
 Der Request-Header für das Token lautet `api-token`.
 
