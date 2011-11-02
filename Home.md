@@ -15,9 +15,11 @@ Die Authentifizierung geschieht über ein Token, welches im HTTP-Request-Header 
 
 Ohne dieses Token können keine API-Funktionen benutzt werden.
 
-Das Token ist ein 36 Zeichen langer String, welcher für jeden Benutzer unterschiedlich ist. Es kann jederzeit ein neues Token erzeugt werden (TODO: Link einfügen).
+Das Token ist ein 36 Zeichen langer String, welcher einen Benutzer eindeutig identifiziert. Jeder Benutzer kann bis zu fünf Token besitzen und diese jederzeit auch wieder löschen und sie damit ungültig machen.
 
 Das Token ist mit der gleichen Vorsicht wie ein Password zu behandeln.
+
+Die API-Tokens können hier verwaltet werden: http://winterpokal.mtb-news.de/api-keys
 
 ### Beispiele
 
