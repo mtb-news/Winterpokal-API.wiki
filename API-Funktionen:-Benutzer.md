@@ -24,7 +24,7 @@ n/a
                 "duration": "2238",
                 "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
             },
-            "Team": {
+            "team": {
                 "id": "581",
                 "name": "Test123",
                 "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/581"
