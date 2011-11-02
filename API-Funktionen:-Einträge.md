@@ -64,3 +64,58 @@
     }
 
 # Neuen Eintrag erstellen
+
+### URL
+
+`/api/v1/entries/add.json`
+
+### GET-Parameter
+
+n/a
+
+### POST-Daten
+
+    {
+        "category": "radfahren",
+        "date": "2011-11-07",
+        "duration": 120,
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit."
+    }
+
+Gültige Werte:
+
+* ***category***: `radfahren`, `laufen`, `skilanglauf`, `alternative_sportarten`
+* ***date***: `YYYY-MM-DD`, z. B. `2011-11-07`. Wertebereich siehe [Regeln](http://winterpokal.mtb-news.de/pages/rules)
+* ***duration***: Dauer in Minuten, ganzzahlig zwischen `0` und `1440`
+* ***description***: Freitext-Beschreibungsfeld, maximal 1000 Zeichen
+
+### Beispielausgabe
+
+Im Response wird die ID des erzeugten Eintrags geliefert.
+
+    {
+        "status": "OK",
+        "messages": [],
+        "data": {
+            "entry": {
+                "id": 2462383,
+            }
+        }
+    }
+
+Wenn die Daten des Eintrags ungültig sind, wird im Feld ***status*** `ERROR` geliefert und in ***messages*** eine Liste der Fehler:
+
+    {
+        "status": "ERROR",
+        "messages": {
+            "category": "Invalid category",
+            "duration": "Invalid duration",
+            "date": "Invalid date",
+            "description": "Invalid description"
+        },
+        "data": {
+            "entry": {
+                "id": 2462383,
+            }
+        }
+    }
