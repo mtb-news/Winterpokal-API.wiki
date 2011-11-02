@@ -25,7 +25,7 @@ Gültige Werte:
 * ***category***: `radfahren`, `laufen`, `skilanglauf`, `alternative_sportarten`
 * ***date***: `YYYY-MM-DD`, z. B. `2011-11-07`. Wertebereich siehe [Regeln](http://winterpokal.mtb-news.de/pages/rules)
 * ***duration***: Dauer in Minuten, ganzzahlig zwischen `0` und `1440`
-* ***vertical_metres***: Höhenmeter, ganzzahlig. Wird bei alternativen Sportarten verworfen.
+* ***vertical_metres***: Höhenmeter, ganzzahlig. Wird bei `alternative_sportarten` verworfen.
 * ***description***: Freitext-Beschreibungsfeld, maximal 250 Zeichen
 
 ### Beispielausgabe
