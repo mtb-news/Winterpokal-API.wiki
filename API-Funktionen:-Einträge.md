@@ -1,5 +1,7 @@
 ## Meine Einträge abrufen
 
+TODO
+
 ## Einträge eines bestimmten Users abrufen
 
 ### URL
