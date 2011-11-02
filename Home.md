@@ -60,6 +60,10 @@ Die API-Tokens können hier verwaltet werden: http://winterpokal.mtb-news.de/api
 
     print_r($parsed_result);
 
+## Rate-Limiting
+
+Noch nicht.
+
 ## Datenformat
 
 Die API liefert die Daten im JSON-Format. POST-Daten an die API werden ebenfalls in JSON erwartet.
