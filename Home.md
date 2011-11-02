@@ -38,6 +38,6 @@ Dabei bedeuten:
 
 Einige API-Funktionen bieten die Möglichkeit, mit weiteren Parameter die Ausgabe noch weiter zu manipulieren. Beispielsweise kann die Anzahl der gelieferten Einträge bei manchen Methoden eingeschränkt werden:
 
-`http://winterpokal.mtb-news.de/api/v1/<TYPE>/<METHOD>/<ARGUMENT>.json/<PARAM1>:<VALUE1>/<PARAM2>:<VALUE2>`
+`http://winterpokal.mtb-news.de/api/v1/<TYPE>/<METHOD>/<ARGUMENT>.json?<PARAM1>=<VALUE1>&<PARAM2>=<VALUE2>`
 
-Dabei werden die Parameter-Namen von den Parameter-Werten durch Doppelpunkt voneinander getrennt, die verschiedenen Parameter-Wert-Paare durch Slashes.
+Parameter-Namen und -Werte werden als normale GET-Parameter übergeben.
