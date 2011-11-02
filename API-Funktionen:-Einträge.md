@@ -1,5 +1,3 @@
-# Einträge abrufen
-
 ## Meine Einträge
 
 ## Einträge eines bestimmten Users
