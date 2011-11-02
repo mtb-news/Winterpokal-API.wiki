@@ -16,6 +16,10 @@ Ohne dieses Token können keine API-Funktionen benutzt werden.
 
 Das Token ist ein 36 Zeichen langer String, welcher für jeden Benutzer unterschiedlich ist. Es kann jederzeit ein neues Token erzeugt werden (TODO: Link einfügen).
 
+Beispiel für einen Request mit dem **curl**-Command-Line-Tool:
+
+    curl -H 'api_token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG' http://winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
+
 Das Token ist mit der gleichen Vorsicht wie ein Password zu behandeln.
 
 ## Datenformat
