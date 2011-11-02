@@ -1,5 +1,10 @@
 # API Funktionen: Einträge 
 
+* Neuen Eintrag erstellen
+* Neueste Einträge auslesen
+* Einträge eines Users auslesen
+* Meine Einträge auslesen
+
 ## Neuen Eintrag erstellen
 
 ### URL
