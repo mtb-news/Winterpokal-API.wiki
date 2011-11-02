@@ -1,20 +1,75 @@
-## Meine Einträge abrufen
+# Neuen Eintrag erstellen
+
+## URL
+
+`/api/v1/entries/add.json`
+
+## GET-Parameter
+
+n/a
+
+## POST-Daten
+
+    {
+        "category": "radfahren",
+        "date": "2011-11-07",
+        "duration": 120,
+        "vertical_metres": 352,
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit."
+    }
+
+Gültige Werte:
+
+* ***category***: `radfahren`, `laufen`, `skilanglauf`, `alternative_sportarten`
+* ***date***: `YYYY-MM-DD`, z. B. `2011-11-07`. Wertebereich siehe [Regeln](http://winterpokal.mtb-news.de/pages/rules)
+* ***duration***: Dauer in Minuten, ganzzahlig zwischen `0` und `1440`
+* ***vertical_metres***: Höhenmeter, ganzzahlig. Wird bei alternativen Sportarten verworfen.
+* ***description***: Freitext-Beschreibungsfeld, maximal 250 Zeichen
+
+## Beispielausgabe
+
+Im Response wird die ID des erzeugten Eintrags geliefert.
+
+    {
+        "status": "OK",
+        "messages": [],
+        "data": {
+            "entry": {
+                "id": 2462383
+            }
+        }
+    }
+
+Wenn die Daten des Eintrags ungültig sind, wird im Feld ***status*** `ERROR` geliefert und in ***messages*** eine Liste der Fehler. Beispiel:
+
+    {
+        "status": "ERROR",
+        "messages": {
+            "dateline": "Datum des Eintrags darf nicht in der Zukunft liegen",
+            "duration": "Dauer der Einheit muss zwischen 1 und 1440 Minuten liegen",
+            "category": "Bitte Sportart auswählen",
+            "notes": "Maximale Länge: 250 Zeichen"
+        },
+        "data": null
+    }
+
+# Meine Einträge abrufen
 
 TODO
 
-## Einträge eines bestimmten Users abrufen
+# Einträge eines bestimmten Users abrufen
 
-### URL
+## URL
 
 `/api/v1/entries/user/<USERID>.json`
 
 * `USERID`: Die Benutzer-ID, z. B. `257` 
 
-### GET-Parameter
+## GET-Parameter
 
 * `limit` - Anzahl der Einträge begrenzen (Default: alle Einträge)
 
-### Beispielausgabe
+## Beispielausgabe
 
     {
         "status": "OK",
@@ -63,59 +118,4 @@ TODO
                 "duration": "2238"
             }
         }]
-    }
-
-# Neuen Eintrag erstellen
-
-### URL
-
-`/api/v1/entries/add.json`
-
-### GET-Parameter
-
-n/a
-
-### POST-Daten
-
-    {
-        "category": "radfahren",
-        "date": "2011-11-07",
-        "duration": 120,
-        "vertical_metres": 352,
-        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit."
-    }
-
-Gültige Werte:
-
-* ***category***: `radfahren`, `laufen`, `skilanglauf`, `alternative_sportarten`
-* ***date***: `YYYY-MM-DD`, z. B. `2011-11-07`. Wertebereich siehe [Regeln](http://winterpokal.mtb-news.de/pages/rules)
-* ***duration***: Dauer in Minuten, ganzzahlig zwischen `0` und `1440`
-* ***vertical_metres***: Höhenmeter, ganzzahlig. Wird bei alternativen Sportarten verworfen.
-* ***description***: Freitext-Beschreibungsfeld, maximal 250 Zeichen
-
-### Beispielausgabe
-
-Im Response wird die ID des erzeugten Eintrags geliefert.
-
-    {
-        "status": "OK",
-        "messages": [],
-        "data": {
-            "entry": {
-                "id": 2462383
-            }
-        }
-    }
-
-Wenn die Daten des Eintrags ungültig sind, wird im Feld ***status*** `ERROR` geliefert und in ***messages*** eine Liste der Fehler. Beispiel:
-
-    {
-        "status": "ERROR",
-        "messages": {
-            "dateline": "Datum des Eintrags darf nicht in der Zukunft liegen",
-            "duration": "Dauer der Einheit muss zwischen 1 und 1440 Minuten liegen",
-            "category": "Bitte Sportart auswählen",
-            "notes": "Maximale Länge: 250 Zeichen"
-        },
-        "data": null
     }
