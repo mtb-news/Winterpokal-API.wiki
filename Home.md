@@ -16,11 +16,44 @@ Ohne dieses Token können keine API-Funktionen benutzt werden.
 
 Das Token ist ein 36 Zeichen langer String, welcher für jeden Benutzer unterschiedlich ist. Es kann jederzeit ein neues Token erzeugt werden (TODO: Link einfügen).
 
-Beispiel für einen Request mit dem **curl**-Command-Line-Tool:
+Das Token ist mit der gleichen Vorsicht wie ein Password zu behandeln.
+
+### Beispiele
+
+**curl**-Command-Line-Tool:
 
     curl -H 'api_token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG' http://winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
 
-Das Token ist mit der gleichen Vorsicht wie ein Password zu behandeln.
+**PHP**-Beispielskript:
+
+    <?php
+    // initialize curl ressource handle
+    $c = curl_init('http://winterpokal-local.mtb-news.de/api/v1/entries/user/257.json?limit=1');
+
+    // set API token header
+    curl_setopt(
+        $c,
+        CURLOPT_HTTPHEADER,
+        array('api_token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG')
+    );
+
+    // store the response body into a variable instead of directly printing it
+    curl_setopt($c, CURLOPT_RETURNTRANSFER, true);
+
+    // execute the request
+    $result = curl_exec($c);
+
+    if (! $result) {
+        throw new RuntimeException('ERR_CURL_REQUEST_FAILED');
+    }
+
+    $parsed_result = json_decode($result);
+
+    if ($parsed_result === null) {
+        throw new RuntimeException('ERR_CANNOT_DECODE_RESPONSE');
+    }
+
+    print_r($parsed_result);
 
 ## Datenformat
 
