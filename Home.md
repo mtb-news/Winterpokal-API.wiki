@@ -23,13 +23,14 @@ Die API liefert die Daten im JSON-Format. POST-Daten an die API werden ebenfalls
 Die API-Funktionen können folgendermaßen angesprochen werden:
 
 `http://winterpokal.mtb-news.de/api/v1/<TYPE>/<METHOD>.json`
+
 `http://winterpokal.mtb-news.de/api/v1/<TYPE>/<METHOD>/<ARGUMENT>.json`
 
 Dabei bedeuten:
 
-`TYPE`: Datentyp, z. B. `entries` für Einträge oder `users` für Benutzer
-`METHOD`: Methode, die aufgerufen wird, z. B. `add` oder `delete`
-`ARGUMENT`: Argument für die Methode, damit wird z. B. eine ID übergeben
+* `TYPE`: Datentyp, z. B. `entries` für Einträge oder `users` für Benutzer
+* `METHOD`: Methode, die aufgerufen wird, z. B. `add` oder `delete`
+* `ARGUMENT`: Argument für die Methode, damit wird z. B. eine ID übergeben
 
 Einige API-Funktionen bieten die Möglichkeit, mit weiteren Parameter die Ausgabe noch weiter zu manipulieren. Beispielsweise kann die Anzahl der gelieferten Einträge bei manchen Methoden eingeschränkt werden:
 
