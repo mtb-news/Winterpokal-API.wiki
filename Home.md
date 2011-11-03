@@ -54,13 +54,13 @@ curl_setopt($c, CURLOPT_RETURNTRANSFER, true);
 // execute the request
 $result = curl_exec($c);
 
-if (! $result) {
+if (false === $result) {
     throw new RuntimeException('ERR_CURL_REQUEST_FAILED');
 }
 
 $parsed_result = json_decode($result);
 
-if ($parsed_result === null) {
+if (null === $parsed_result) {
     throw new RuntimeException('ERR_CANNOT_DECODE_RESPONSE');
 }
 
