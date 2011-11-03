@@ -10,6 +10,7 @@ Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge a
 * [Winterpokal-Benutzer](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Benutzer)
 * [Winterpokal-Teams](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Teams)
 * [Winterpokal-Ranking](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Ranking)
+* [Winterpokal-Favoriten](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Favoriten)
 
 ## Authentifizierung
 
