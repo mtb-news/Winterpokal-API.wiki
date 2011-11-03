@@ -84,8 +84,6 @@
         }
     }]
 }
-    }
-}
 ```
 
 ## Teamranking abrufen
@@ -104,8 +102,27 @@
 {
     "status": "OK",
     "messages": [],
-    "data": {
-        ***TODO***
-    }
+    "data": [{
+        "ranking": {
+            "position": 1,
+            "preweek": 1
+        },
+        "team": {
+            "id": "93",
+            "name": "KTWR goes race around the clock Team I",
+            "url": "http:\/\/winterpokal-local.mtb-news.de\/\/teams\/view\/93"
+        }
+    },
+    {
+        "ranking": {
+            "position": 2,
+            "preweek": 2
+        },
+        "team": {
+            "id": "131",
+            "name": "biehler-procycle.de",
+            "url": "http:\/\/winterpokal-local.mtb-news.de\/\/teams\/view\/131"
+        }
+    }]
 }
 ```
