@@ -17,13 +17,15 @@
 
 ### Beispielausgabe
 
-    {
-        "status": "OK",
-        "messages": [],
-        "data": {
-            ***TODO***
-        }
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {
+        ***TODO***
     }
+}
+```
 
 ## Teamranking abrufen
 
@@ -39,10 +41,12 @@
 
 ### Beispielausgabe
 
-    {
-        "status": "OK",
-        "messages": [],
-        "data": {
-            ***TODO***
-        }
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {
+        ***TODO***
     }
+}
+```
