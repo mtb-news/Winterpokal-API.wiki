@@ -2,6 +2,8 @@
 
 ## Meine Favoriten (Benutzer) abrufen
 
+***Noch nicht implementiert***
+
 ### URL
 
 `/api/v1/favorites/users.json`
@@ -23,6 +25,8 @@ n/a
 ```
 
 ## Meine Favoriten (Teams) abrufen
+
+***Noch nicht implementiert***
 
 ### URL
 
