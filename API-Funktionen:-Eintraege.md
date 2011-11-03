@@ -13,12 +13,14 @@
 
 ### POST-Daten
 
-    {
-        "category": "radfahren",
-        "date": "2011-11-07",
-        "duration": 120,
-        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit."
-    }
+```javascript
+{
+    "category": "radfahren",
+    "date": "2011-11-07",
+    "duration": 120,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit."
+}
+```
 
 Gültige Werte:
 
@@ -31,28 +33,32 @@ Gültige Werte:
 
 Im Response wird die ID des erzeugten Eintrags geliefert.
 
-    {
-        "status": "OK",
-        "messages": [],
-        "data": {
-            "entry": {
-                "id": 2462383
-            }
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {
+        "entry": {
+            "id": 2462383
         }
     }
+}
+```
 
 Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert `ERROR` und in ***messages*** eine Liste der Fehler. Beispiel:
 
-    {
-        "status": "ERROR",
-        "messages": {
-            "dateline": "Datum des Eintrags darf nicht in der Zukunft liegen",
-            "duration": "Dauer der Einheit muss zwischen 1 und 1440 Minuten liegen",
-            "category": "Bitte Sportart auswählen",
-            "notes": "Maximale Länge: 250 Zeichen"
-        },
-        "data": null
-    }
+```javascript
+{
+    "status": "ERROR",
+    "messages": {
+        "dateline": "Datum des Eintrags darf nicht in der Zukunft liegen",
+        "duration": "Dauer der Einheit muss zwischen 1 und 1440 Minuten liegen",
+        "category": "Bitte Sportart auswählen",
+        "notes": "Maximale Länge: 250 Zeichen"
+    },
+    "data": null
+}
+```
 
 ## Meine Einträge abrufen
 
@@ -66,33 +72,35 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 
 ### Beispielausgabe
 
-    {
-        "status": "OK",
-        "messages": [],
-        "data": [{
-            "entry": {
-                "id": "169943",
-                "category": "Radfahren",
-                "date": "2011-03-13",
-                "description": "",
-                "duration": "110",
-                "points": "7",
-                "created": "2011-03-14 08:16:15"
-            },
-            "category": {
-                "id": "radfahren",
-                "title": "Radfahren"
-            },
-            "user": {
-                "id": "257",
-                "name": "rik",
-                "entries": "11",
-                "points": "39",
-                "duration": "2238",
-                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
-            }
-        }]
-    }
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": [{
+        "entry": {
+            "id": "169943",
+            "category": "Radfahren",
+            "date": "2011-03-13",
+            "description": "",
+            "duration": "110",
+            "points": "7",
+            "created": "2011-03-14 08:16:15"
+        },
+        "category": {
+            "id": "radfahren",
+            "title": "Radfahren"
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "11",
+            "points": "39",
+            "duration": "2238",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        }
+    }]
+}
+```
 
 ## Einträge eines bestimmten Users abrufen
 
@@ -108,57 +116,58 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 
 ### Beispielausgabe
 
-    {
-        "status": "OK",
-        "messages": [],
-        "data": [{
-            "entry": {
-                "id": "169943",
-                "category": "Radfahren",
-                "date": "2011-03-13",
-                "description": "",
-                "duration": "110",
-                "points": "7",
-                "created": "2011-03-14 08:16:15"
-            },
-            "category": {
-                "id": "radfahren",
-                "title": "Radfahren"
-            },
-            "user": {
-                "id": "257",
-                "name": "rik",
-                "entries": "11",
-                "points": "39",
-                "duration": "2238",
-                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
-            }
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": [{
+        "entry": {
+            "id": "169943",
+            "category": "Radfahren",
+            "date": "2011-03-13",
+            "description": "",
+            "duration": "110",
+            "points": "7",
+            "created": "2011-03-14 08:16:15"
         },
-        {
-            "entry": {
-                "id": "169942",
-                "category": "Alternative Sportarten",
-                "date": "2011-03-06",
-                "description": "",
-                "duration": "480",
-                "points": "2",
-                "created": "2011-03-14 08:16:00"
-            },
-            "category": {
-                "id": "alternative_sportarten",
-                "title": "Alternative Sportarten"
-            },
-            "user": {
-                "id": "257",
-                "name": "rik",
-                "entries": "11",
-                "points": "39",
-                "duration": "2238",
-                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
-            }
-        }]
-    }
-
+        "category": {
+            "id": "radfahren",
+            "title": "Radfahren"
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "11",
+            "points": "39",
+            "duration": "2238",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        }
+    },
+    {
+        "entry": {
+            "id": "169942",
+            "category": "Alternative Sportarten",
+            "date": "2011-03-06",
+            "description": "",
+            "duration": "480",
+            "points": "2",
+            "created": "2011-03-14 08:16:00"
+        },
+        "category": {
+            "id": "alternative_sportarten",
+            "title": "Alternative Sportarten"
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "11",
+            "points": "39",
+            "duration": "2238",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        }
+    }]
+}
+```
 
 ## Einträge eines bestimmten Teams abrufen
 
@@ -174,56 +183,58 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 
 ### Beispielausgabe
 
-    {
-        "status": "OK",
-        "messages": [],
-        "data": [{
-            "entry": {
-                "id": "169943",
-                "category": "Radfahren",
-                "date": "2011-03-13",
-                "description": "",
-                "duration": "110",
-                "points": "7",
-                "created": "2011-03-14 08:16:15"
-            },
-            "category": {
-                "id": "radfahren",
-                "title": "Radfahren"
-            },
-            "user": {
-                "id": "257",
-                "name": "rik",
-                "entries": "11",
-                "points": "39",
-                "duration": "2238",
-                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
-            }
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": [{
+        "entry": {
+            "id": "169943",
+            "category": "Radfahren",
+            "date": "2011-03-13",
+            "description": "",
+            "duration": "110",
+            "points": "7",
+            "created": "2011-03-14 08:16:15"
         },
-        {
-            "entry": {
-                "id": "169942",
-                "category": "Alternative Sportarten",
-                "date": "2011-03-06",
-                "description": "",
-                "duration": "480",
-                "points": "2",
-                "created": "2011-03-14 08:16:00"
-            },
-            "category": {
-                "id": "alternative_sportarten",
-                "title": "Alternative Sportarten"
-            },
-            "user": {
-                "id": "257",
-                "name": "rik",
-                "entries": "11",
-                "points": "39",
-                "duration": "2238",
-                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
-            }
-        }]
-    }
+        "category": {
+            "id": "radfahren",
+            "title": "Radfahren"
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "11",
+            "points": "39",
+            "duration": "2238",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        }
+    },
+    {
+        "entry": {
+            "id": "169942",
+            "category": "Alternative Sportarten",
+            "date": "2011-03-06",
+            "description": "",
+            "duration": "480",
+            "points": "2",
+            "created": "2011-03-14 08:16:00"
+        },
+        "category": {
+            "id": "alternative_sportarten",
+            "title": "Alternative Sportarten"
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "11",
+            "points": "39",
+            "duration": "2238",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        }
+    }]
+}
+```
 
 ## Neueste Einträge abrufen
 
@@ -237,53 +248,55 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 
 ### Beispielausgabe
 
-    {
-        "status": "OK",
-        "messages": [],
-        "data": [{
-            "entry": {
-                "id": "169943",
-                "category": "Radfahren",
-                "date": "2011-03-13",
-                "description": "",
-                "duration": "110",
-                "points": "7",
-                "created": "2011-03-14 08:16:15"
-            },
-            "category": {
-                "id": "radfahren",
-                "title": "Radfahren"
-            },
-            "user": {
-                "id": "257",
-                "name": "rik",
-                "entries": "11",
-                "points": "39",
-                "duration": "2238",
-                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
-            }
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": [{
+        "entry": {
+            "id": "169943",
+            "category": "Radfahren",
+            "date": "2011-03-13",
+            "description": "",
+            "duration": "110",
+            "points": "7",
+            "created": "2011-03-14 08:16:15"
         },
-        {
-            "entry": {
-                "id": "169942",
-                "category": "Alternative Sportarten",
-                "date": "2011-03-06",
-                "description": "",
-                "duration": "480",
-                "points": "2",
-                "created": "2011-03-14 08:16:00"
-            },
-            "category": {
-                "id": "alternative_sportarten",
-                "title": "Alternative Sportarten"
-            },
-            "user": {
-                "id": "257",
-                "name": "rik",
-                "entries": "11",
-                "points": "39",
-                "duration": "2238",
-                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
-            }
-        }]
-    }
+        "category": {
+            "id": "radfahren",
+            "title": "Radfahren"
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "11",
+            "points": "39",
+            "duration": "2238",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        }
+    },
+    {
+        "entry": {
+            "id": "169942",
+            "category": "Alternative Sportarten",
+            "date": "2011-03-06",
+            "description": "",
+            "duration": "480",
+            "points": "2",
+            "created": "2011-03-14 08:16:00"
+        },
+        "category": {
+            "id": "alternative_sportarten",
+            "title": "Alternative Sportarten"
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "11",
+            "points": "39",
+            "duration": "2238",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        }
+    }]
+}
+```
