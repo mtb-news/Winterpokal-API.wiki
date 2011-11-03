@@ -1,5 +1,7 @@
 # API Funktionen: Teams
 
+* Teaminformationen abrufen
+
 ## Teaminformationen abrufen
 
 ### URL
