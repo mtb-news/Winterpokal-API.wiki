@@ -11,9 +11,10 @@
 
 ### GET-Parameter
 
+* `filter`: Filtern nach Sportarten. Gültige Werte: ***TODO***
+* `mode`: Gibt an, ob das Ranking nach Punkten oder nach der Zeit berechnet wird. Sinnvoll nur beim Gesamtranking und beim Ranking der alternativen Sportarten. Mögliche Werte: `points` oder `time`.
 * `limit`: Anzahl der Einträge, welche geliefert werden. Default- und Maximalwert ist `100`.
 * `start`: Platzierung, bei der die Liste beginnen soll. Defaultwert ist `1`.
-* `filter`: Filtern nach Sportarten. Gültige Werte: ***TODO***
 
 ### Beispielausgabe
 
@@ -35,9 +36,10 @@
 
 ### GET-Parameter
 
+* `filter`: Filtern nach Sportarten. Gültige Werte: ***TODO***
+* `mode`: Gibt an, ob das Ranking nach Punkten oder nach der Zeit berechnet wird. Sinnvoll nur beim Gesamtranking und beim Ranking der alternativen Sportarten. Mögliche Werte: `points` oder `time`.
 * `limit`: Anzahl der Einträge, welche geliefert werden. Default- und Maximalwert ist `100`.
 * `start`: Platzierung, bei der die Liste beginnen soll. Defaultwert ist `1`.
-* `filter`: Filtern nach Sportarten. Gültige Werte: ***TODO***
 
 ### Beispielausgabe
 
