@@ -11,10 +11,6 @@
 
 `/api/v1/entries/add.json`
 
-### GET-Parameter
-
-n/a
-
 ### POST-Daten
 
     {
