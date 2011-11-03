@@ -24,7 +24,7 @@ Das Token ist ein 36 Zeichen langer String, welcher einen Benutzer eindeutig ide
 
 Das Token ist mit der gleichen Vorsicht wie ein Password zu behandeln.
 
-Die API-Tokens können hier verwaltet werden: http://winterpokal.mtb-news.de/api-keys
+Die API-Tokens können hier verwaltet werden: http://winterpokal.mtb-news.de/api-keys oder http://winterpokal.rennrad-news.de/api-keys
 
 ### Beispiele
 
@@ -77,6 +77,8 @@ Noch nicht.
 Die API liefert die Daten im JSON-Format. POST-Daten an die API werden ebenfalls in JSON erwartet.
 
 ## URLs
+
+**Info:** Der Winterpokal auf rennrad-news.de bietet die selben API-Funktionen. In den URLs muss lediglich `mtb-news.de` durch `rennrad-news.de` ersetzt werden.
 
 Die API-Funktionen können folgendermaßen angesprochen werden:
 
