@@ -1,5 +1,7 @@
 # API Funktionen: Benutzer
 
+* Benutzerinformationen abrufen
+
 ## Benutzerinformationen abrufen
 
 ### URL
