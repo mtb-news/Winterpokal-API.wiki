@@ -56,7 +56,42 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 
 ## Meine Einträge abrufen
 
-TODO
+### URL
+
+`/api/v1/entries/my.json`
+
+### GET-Parameter
+
+* `limit` - Anzahl der Einträge begrenzen (Default: alle Einträge)
+
+### Beispielausgabe
+
+    {
+        "status": "OK",
+        "messages": [],
+        "data": [{
+            "entry": {
+                "id": "169943",
+                "category": "Radfahren",
+                "date": "2011-03-13",
+                "description": "",
+                "duration": "110",
+                "points": "7",
+                "created": "2011-03-14 08:16:15"
+            },
+            "category": {
+                "id": "radfahren",
+                "title": "Radfahren"
+            },
+            "user": {
+                "id": "257",
+                "name": "rik",
+                "entries": "11",
+                "points": "39",
+                "duration": "2238"
+            }
+        }]
+    }
 
 # Einträge eines bestimmten Users abrufen
 
