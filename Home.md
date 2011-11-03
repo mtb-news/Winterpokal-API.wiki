@@ -30,8 +30,9 @@ Die API-Tokens können hier verwaltet werden: http://winterpokal.mtb-news.de/api
 
 **curl**-Command-Line-Tool:
 
-```
-curl -H 'api-token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG' http://api.winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
+```shell
+curl -H 'api-token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG' \
+http://api.winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
 ```
 
 **PHP**-Beispielskript:
