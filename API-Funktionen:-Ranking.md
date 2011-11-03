@@ -23,7 +23,67 @@
     "status": "OK",
     "messages": [],
     "data": {
-        ***TODO***
+        {
+    "status": "OK",
+    "messages": [],
+    "data": [{
+        "ranking": {
+            "position": 2113,
+            "preweek": 2113
+        },
+        "user": {
+            "id": "38859",
+            "name": "Michaelmini",
+            "entries": "0",
+            "points": "109",
+            "duration": "1740",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/38859"
+        },
+        "team": {
+            "id": "233",
+            "name": "Luschen Express",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/233"
+        }
+    },
+    {
+        "ranking": {
+            "position": 2114,
+            "preweek": 2436
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "21",
+            "points": "109",
+            "duration": "3438",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        },
+        "team": {
+            "id": "386",
+            "name": "Berliner mit Mandeln",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/386"
+        }
+    },
+    {
+        "ranking": {
+            "position": 2115,
+            "preweek": 2116
+        },
+        "user": {
+            "id": "106134",
+            "name": "Schwitzefiks",
+            "entries": "0",
+            "points": "108",
+            "duration": "2125",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/106134"
+        },
+        "team": {
+            "id": "492",
+            "name": "die \u00dcberheftigen",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/492"
+        }
+    }]
+}
     }
 }
 ```
