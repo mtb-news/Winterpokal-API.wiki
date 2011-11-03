@@ -93,7 +93,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
         }]
     }
 
-# Einträge eines bestimmten Users abrufen
+## Einträge eines bestimmten Users abrufen
 
 ### URL
 
