@@ -8,6 +8,7 @@ Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge a
 
 * [Winterpokal-Einträge](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Eintr%C3%A4ge)
 * [Winterpokal-Benutzer](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Benutzer)
+* [Winterpokal-Benutzer](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Teams)
 
 ## Authentifizierung
 
