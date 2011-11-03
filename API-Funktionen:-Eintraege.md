@@ -88,7 +88,8 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
                 "name": "rik",
                 "entries": "11",
                 "points": "39",
-                "duration": "2238"
+                "duration": "2238",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
             }
         }]
     }
@@ -129,7 +130,8 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
                 "name": "rik",
                 "entries": "11",
                 "points": "39",
-                "duration": "2238"
+                "duration": "2238",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
             }
         },
         {
@@ -151,7 +153,74 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
                 "name": "rik",
                 "entries": "11",
                 "points": "39",
-                "duration": "2238"
+                "duration": "2238",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+            }
+        }]
+    }
+
+
+## Einträge eines bestimmten Teams abrufen
+
+### URL
+
+`/api/v1/entries/team/<TEAMID>.json`
+
+* `TEAMID`: Die Team-ID, z. B. `21`
+
+### GET-Parameter
+
+* `limit` - Anzahl der Einträge begrenzen (Default: alle Einträge) ***Achtung:*** Response kann recht groß werden…
+
+### Beispielausgabe
+
+    {
+        "status": "OK",
+        "messages": [],
+        "data": [{
+            "entry": {
+                "id": "169943",
+                "category": "Radfahren",
+                "date": "2011-03-13",
+                "description": "",
+                "duration": "110",
+                "points": "7",
+                "created": "2011-03-14 08:16:15"
+            },
+            "category": {
+                "id": "radfahren",
+                "title": "Radfahren"
+            },
+            "user": {
+                "id": "257",
+                "name": "rik",
+                "entries": "11",
+                "points": "39",
+                "duration": "2238",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+            }
+        },
+        {
+            "entry": {
+                "id": "169942",
+                "category": "Alternative Sportarten",
+                "date": "2011-03-06",
+                "description": "",
+                "duration": "480",
+                "points": "2",
+                "created": "2011-03-14 08:16:00"
+            },
+            "category": {
+                "id": "alternative_sportarten",
+                "title": "Alternative Sportarten"
+            },
+            "user": {
+                "id": "257",
+                "name": "rik",
+                "entries": "11",
+                "points": "39",
+                "duration": "2238",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
             }
         }]
     }
@@ -190,7 +259,8 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
                 "name": "rik",
                 "entries": "11",
                 "points": "39",
-                "duration": "2238"
+                "duration": "2238",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
             }
         },
         {
@@ -212,7 +282,8 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
                 "name": "rik",
                 "entries": "11",
                 "points": "39",
-                "duration": "2238"
+                "duration": "2238",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
             }
         }]
     }
