@@ -1,5 +1,8 @@
 # API Funktionen: Ranking
 
+* Ranking abrufen
+* Teamranking abrufen
+
 ## Ranking abrufen
 
 ### URL
