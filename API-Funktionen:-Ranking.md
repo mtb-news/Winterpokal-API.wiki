@@ -96,6 +96,7 @@
 
 * `limit`: Anzahl der Einträge, welche geliefert werden. Default- und Maximalwert ist `100`.
 * `start`: Platzierung, bei der die Liste beginnen soll. Defaultwert ist `1`.
+
 ### Beispielausgabe
 
 ```javascript
