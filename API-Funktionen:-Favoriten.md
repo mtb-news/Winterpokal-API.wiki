@@ -12,13 +12,15 @@ n/a
 
 ### Beispielausgabe
 
-    {
-        "status": "OK",
-        "messages": [],
-        "data": {
-            ***TODO***
-        }
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {
+        ***TODO***
     }
+}
+```
 
 ## Meine Favoriten (Teams) abrufen
 
@@ -32,10 +34,12 @@ n/a
 
 ### Beispielausgabe
 
-    {
-        "status": "OK",
-        "messages": [],
-        "data": {
-            ***TODO***
-        }
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {
+        ***TODO***
     }
+}
+```
