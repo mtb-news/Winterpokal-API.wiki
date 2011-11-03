@@ -30,38 +30,42 @@ Die API-Tokens können hier verwaltet werden: http://winterpokal.mtb-news.de/api
 
 **curl**-Command-Line-Tool:
 
-    curl -H 'api-token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG' http://api.winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
+```
+curl -H 'api-token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG' http://api.winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
+```
 
 **PHP**-Beispielskript:
 
-    <?php
-    // initialize curl ressource handle
-    $c = curl_init('http://api.winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=1');
+```php
+<?php
+// initialize curl ressource handle
+$c = curl_init('http://api.winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=1');
 
-    // set API token header
-    curl_setopt(
-        $c,
-        CURLOPT_HTTPHEADER,
-        array('api-token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG')
-    );
+// set API token header
+curl_setopt(
+    $c,
+    CURLOPT_HTTPHEADER,
+    array('api-token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG')
+);
 
-    // store the response body into a variable instead of directly printing it
-    curl_setopt($c, CURLOPT_RETURNTRANSFER, true);
+// store the response body into a variable instead of directly printing it
+curl_setopt($c, CURLOPT_RETURNTRANSFER, true);
 
-    // execute the request
-    $result = curl_exec($c);
+// execute the request
+$result = curl_exec($c);
 
-    if (! $result) {
-        throw new RuntimeException('ERR_CURL_REQUEST_FAILED');
-    }
+if (! $result) {
+    throw new RuntimeException('ERR_CURL_REQUEST_FAILED');
+}
 
-    $parsed_result = json_decode($result);
+$parsed_result = json_decode($result);
 
-    if ($parsed_result === null) {
-        throw new RuntimeException('ERR_CANNOT_DECODE_RESPONSE');
-    }
+if ($parsed_result === null) {
+    throw new RuntimeException('ERR_CANNOT_DECODE_RESPONSE');
+}
 
-    print_r($parsed_result);
+print_r($parsed_result);
+```
 
 ## Rate-Limiting
 
