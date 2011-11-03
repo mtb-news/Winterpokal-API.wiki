@@ -28,8 +28,8 @@ n/a
             },
             "team": {
                 "id": "581",
-                "name": "Test123",
-                "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/581"
+                "name": "Berliner mit Mandeln",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/21"
             }
         }
     }
