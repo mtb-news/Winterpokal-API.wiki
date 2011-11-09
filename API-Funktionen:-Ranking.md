@@ -116,8 +116,8 @@
             "id": "93",
             "name": "KTWR goes race around the clock Team I",
             "url": "http:\/\/winterpokal-local.mtb-news.de\/\/teams\/view\/93",
-            "points": 6460,
-            "duration": 102790
+            "points": "6460",
+            "duration": "102790"
         }
     },
     {
@@ -129,8 +129,8 @@
             "id": "131",
             "name": "biehler-procycle.de",
             "url": "http:\/\/winterpokal-local.mtb-news.de\/\/teams\/view\/131",
-            "points": 5707,
-            "duration": 93884
+            "points": "5707",
+            "duration": "93884"
         }
     }]
 }
