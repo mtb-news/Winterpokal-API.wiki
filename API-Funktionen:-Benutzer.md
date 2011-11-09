@@ -37,3 +37,50 @@ n/a
     }
 }
 ```
+
+## Benutzer suchen
+
+### URL
+
+`/api/v1/users/search.json`
+
+### GET-Parameter
+
+* `query`: Username oder Teil des Usernamens, URL-encoded
+
+### Beispielausgabe
+
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {[
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "11",
+            "points": "39",
+            "duration": "2238",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        },
+        "team": {
+            "id": "581",
+            "name": "Berliner mit Mandeln",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/21"
+        },
+        "user": {
+            "id": "256",
+            "name": "rikman",
+            "entries": "10",
+            "points": "34",
+            "duration": "2100",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/256"
+        },
+        "team": {
+            "id": "581",
+            "name": "Berliner mit Mandeln",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/21"
+        },        
+    ]}
+}
+```
