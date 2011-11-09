@@ -97,6 +97,10 @@
 * `limit`: Anzahl der Einträge, welche geliefert werden. Default- und Maximalwert ist `100`.
 * `start`: Platzierung, bei der die Liste beginnen soll. Defaultwert ist `1`.
 
+### Änderungen
+
+* _2011-11-09:_ Ausgabe von Punkten und Gesamtzeit der Teams hinzugefügt
+
 ### Beispielausgabe
 
 ```javascript
@@ -111,7 +115,9 @@
         "team": {
             "id": "93",
             "name": "KTWR goes race around the clock Team I",
-            "url": "http:\/\/winterpokal-local.mtb-news.de\/\/teams\/view\/93"
+            "url": "http:\/\/winterpokal-local.mtb-news.de\/\/teams\/view\/93",
+            "points": 6460,
+            "duration": 102790
         }
     },
     {
@@ -122,7 +128,9 @@
         "team": {
             "id": "131",
             "name": "biehler-procycle.de",
-            "url": "http:\/\/winterpokal-local.mtb-news.de\/\/teams\/view\/131"
+            "url": "http:\/\/winterpokal-local.mtb-news.de\/\/teams\/view\/131",
+            "points": 5707,
+            "duration": 93884
         }
     }]
 }
