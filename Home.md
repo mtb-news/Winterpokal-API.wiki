@@ -4,6 +4,13 @@ Wir bieten für den Winterpokal auf MTB-News.de und Rennrad-News.de ein HTTP-API
 
 Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge anzulegen.
 
+## Projekte welche die API-Funktionen nutzen
+
+* Android-App: https://github.com/McSlow/Winterpokal
+* Ruby CLI-Client: https://github.com/meise/ripo
+
+Wenn ihr ein Projekt habt, welche die API-Funktionen nutzt: sagt Bescheid, wir verlinken euch hier!
+
 ## API-Funktionen
 
 * [Winterpokal-Einträge](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Eintraege)
