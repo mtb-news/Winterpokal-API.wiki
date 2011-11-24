@@ -4,7 +4,7 @@ Dazu wird ein normaler POST-Login-Request benutzt, bei dem Benutzername und Kenn
 
 ### URL
 
-`/api/v1/tokens/get.json
+`/api/v1/tokens/get.json`
 
 ### POST-Daten
 
