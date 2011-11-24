@@ -9,14 +9,14 @@ Bei diesem Request muss der API-Key (logischerweise) nicht mitgeschickt werden. 
 **curl**-Command-Line-Tool:
 
 ```bash
-`curl --data 'login=foobar' --data 'password=supersecret' \
+curl --data 'login=foobar' --data 'password=supersecret' \
 http://winterpokal.mtb-news.de/api/v1/tokens/get.json
 ```
 
 oder
 
 ```bash
-`curl --data 'login=foo@example.org' --data 'password=supersecret' \
+curl --data 'login=foo@example.org' --data 'password=supersecret' \
 http://winterpokal.mtb-news.de/api/v1/tokens/get.json
 ```
 
