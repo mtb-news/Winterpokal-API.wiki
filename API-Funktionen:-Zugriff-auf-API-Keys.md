@@ -4,6 +4,20 @@ Dazu wird ein normaler POST-Login-Request benutzt, bei dem Benutzername und Kenn
 
 Bei diesem Request muss der API-Key (logischerweise) nicht mitgeschickt werden. Ein mitgeschickter API-Key hat keine Auswirkung und authentifiziert den Client nicht (es wird eine Fehlermeldung zurückgegeben).
 
+### Beispiele
+
+**curl**-Command-Line-Tool:
+
+```bash
+`curl --data 'login=foobar' --data 'password=supersecret' http://winterpokal.mtb-news.de/api/v1/tokens/get.json
+```
+
+oder
+
+```bash
+`curl --data 'login=foo@example.org' --data 'password=supersecret' http://winterpokal.mtb-news.de/api/v1/tokens/get.json
+```
+
 ### URL
 
 `/api/v1/tokens/get.json`
