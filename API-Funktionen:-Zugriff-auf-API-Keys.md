@@ -29,7 +29,7 @@ http://winterpokal.mtb-news.de/api/v1/tokens/get.json
 * `login`: Benutzername oder E-Mail-Adresse
 * `password`: Kennwort
 
-Die Daten werden als application/x-www-form-urlencoded gesendet.
+Die Daten werden als `application/x-www-form-urlencoded` gesendet.
 
 ### Beispielausgabe
 
