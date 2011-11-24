@@ -33,6 +33,8 @@ Das Token ist mit der gleichen Vorsicht wie ein Password zu behandeln.
 
 Die API-Tokens können hier verwaltet werden: http://winterpokal.mtb-news.de/api-keys oder http://winterpokal.rennrad-news.de/api-keys
 
+Es ist möglich, die Tokens eines Users auch per [speziellem API-Request](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Zugriff-auf-API-Keys) abzurufen. Dazu muss der Client sich mit Benutzername oder E-Mail-Adresse sowie dem Kennwort authentifizieren.
+
 ### Beispiele
 
 **curl**-Command-Line-Tool:
