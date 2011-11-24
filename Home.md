@@ -18,6 +18,7 @@ Wenn ihr ein Projekt habt, welche die API-Funktionen nutzt: sagt Bescheid, wir v
 * [Winterpokal-Teams](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Teams)
 * [Winterpokal-Ranking](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Ranking)
 * [Winterpokal-Favoriten](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Favoriten)
+* [API-Keys abrufen](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Zugriff-auf-API-Keys)
 
 ## Authentifizierung
 
