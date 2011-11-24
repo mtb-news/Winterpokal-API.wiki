@@ -42,7 +42,7 @@ Es ist möglich, die Tokens eines Users auch per [speziellem API-Request](https:
 
 ```bash
 curl -H 'api-token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG' \
-http://winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
+https://winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
 ```
 
 **PHP**-Beispielskript:
@@ -50,7 +50,7 @@ http://winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
 ```php
 <?php
 // initialize curl ressource handle
-$c = curl_init('http://winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=1');
+$c = curl_init('https://winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=1');
 
 // set API token header
 curl_setopt(
@@ -94,9 +94,9 @@ Die API liefert die Daten im JSON-Format. POST-Daten an die API werden ebenfalls
 
 Die API-Funktionen können folgendermaßen angesprochen werden:
 
-`http://winterpokal.mtb-news.de/api/v1/<TYPE>/<METHOD>.json`
+`https://winterpokal.mtb-news.de/api/v1/<TYPE>/<METHOD>.json`
 
-`http://winterpokal.mtb-news.de/api/v1/<TYPE>/<METHOD>/<ARGUMENT>.json`
+`https://winterpokal.mtb-news.de/api/v1/<TYPE>/<METHOD>/<ARGUMENT>.json`
 
 Dabei bedeuten:
 
@@ -106,6 +106,6 @@ Dabei bedeuten:
 
 Einige API-Funktionen bieten die Möglichkeit, mit weiteren Parameter die Ausgabe noch weiter zu manipulieren. Beispielsweise kann die Anzahl der gelieferten Einträge bei manchen Methoden eingeschränkt werden:
 
-`http://winterpokal.mtb-news.de/api/v1/<TYPE>/<METHOD>/<ARGUMENT>.json?<PARAM1>=<VALUE1>&<PARAM2>=<VALUE2>`
+`https://winterpokal.mtb-news.de/api/v1/<TYPE>/<METHOD>/<ARGUMENT>.json?<PARAM1>=<VALUE1>&<PARAM2>=<VALUE2>`
 
 Parameter-Namen und -Werte werden als normale GET-Parameter übergeben.
