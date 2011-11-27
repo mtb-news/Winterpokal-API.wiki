@@ -4,6 +4,8 @@ Dazu wird ein normaler POST-Login-Request benutzt, bei dem Benutzername und Kenn
 
 Bei diesem Request muss der API-Key (logischerweise) nicht mitgeschickt werden. Ein mitgeschickter API-Key hat keine Auswirkung und authentifiziert den Client nicht (es wird eine Fehlermeldung zurückgegeben).
 
+Sollte für den authentifizierten User noch kein API-Key existieren, wird automatisch einer erstellt und zurückgegegeben.
+
 ### Beispiele
 
 **curl**-Command-Line-Tool:
