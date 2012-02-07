@@ -48,6 +48,7 @@ n/a
 
 * `query`: Username oder Teil des Usernamens, URL-encoded
 * `limit`: Anzahl der Einträge, welche geliefert werden. Default- und Maximalwert ist 50.
+
 ### Beispielausgabe
 
 ```javascript
