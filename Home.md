@@ -45,6 +45,12 @@ curl -H 'api-token: DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG' \
 https://winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5
 ```
 
+**[httpie](https://github.com/jkbr/httpie)**-Command-Line-Tool:
+
+```bash
+http winterpokal.mtb-news.de/api/v1/entries/user/257.json?limit=5 api-token:DFHDGFEHGDHFBXCBXSRTHGBDBNBDBQETSSAG
+```
+
 **PHP**-Beispielskript:
 
 ```php
