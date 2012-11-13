@@ -142,7 +142,7 @@
 
 ### URL
 
-`/api/v1/user_ranking/get/<ID>.json`
+`/api/v1/user_ranking/user/<ID>.json`
 
 * `ID`: Benutzer-ID, z. B. `257`
 
@@ -182,7 +182,7 @@ n/a
 
 ### URL
 
-`/api/v1/team_ranking/get/<ID>.json`
+`/api/v1/team_ranking/team/<ID>.json`
 
 * `ID`: Team-ID, z. B. `131`
 
