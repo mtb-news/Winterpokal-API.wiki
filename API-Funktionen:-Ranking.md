@@ -177,3 +177,37 @@ n/a
     }
 }
 ```
+
+## Ranking-Position eines Teams abrufen
+
+### URL
+
+`/api/v1/team_ranking/get/<ID>.json`
+
+* `ID`: Team-ID, z. B. `131`
+
+### GET-Parameter
+
+n/a
+
+### Beispielausgabe
+
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {
+        "ranking": {
+            "position": 2,
+            "preweek": 2
+        },
+        "team": {
+            "id": "131",
+            "name": "biehler-procycle.de",
+            "url": "http:\/\/winterpokal-local.mtb-news.de\/\/teams\/view\/131",
+            "points": "5707",
+            "duration": "93884"
+        }
+    }
+}
+```
