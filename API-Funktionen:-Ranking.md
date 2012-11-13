@@ -158,8 +158,7 @@ n/a
     "messages": [],
     "data": {
         "ranking": {
-            "position": 2113,
-            "preweek": 2113
+            "position": 2113
         },
         "user": {
             "id": "257",
@@ -198,8 +197,7 @@ n/a
     "messages": [],
     "data": {
         "ranking": {
-            "position": 2,
-            "preweek": 2
+            "position": 2
         },
         "team": {
             "id": "131",
