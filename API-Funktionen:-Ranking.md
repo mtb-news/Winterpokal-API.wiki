@@ -2,6 +2,8 @@
 
 * Ranking abrufen
 * Teamranking abrufen
+* Ranking-Position eines Benutzers abrufen
+* Ranking-Position eines Teams abrufen
 
 ## Ranking abrufen
 
