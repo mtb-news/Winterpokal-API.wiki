@@ -138,7 +138,7 @@
 }
 ```
 
-## Ranking-Position eines Benutzers abrufen
+## Ranking-Position eines Benutzers abrufen (GEPLANTE FUNKTION)
 
 ### URL
 
@@ -177,7 +177,7 @@ n/a
 }
 ```
 
-## Ranking-Position eines Teams abrufen
+## Ranking-Position eines Teams abrufen (GEPLANTE FUNKTION)
 
 ### URL
 
