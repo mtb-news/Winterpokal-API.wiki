@@ -137,3 +137,43 @@
     }]
 }
 ```
+
+## Ranking-Position eines Benutzers abrufen
+
+### URL
+
+`/api/v1/user_ranking/get/<ID>.json`
+
+* `ID`: Benutzer-ID, z. B. `257`
+
+### GET-Parameter
+
+n/a
+
+### Beispielausgabe
+
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {
+        "ranking": {
+            "position": 2113,
+            "preweek": 2113
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "11",
+            "points": "39",
+            "duration": "2238",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        },
+        "team": {
+            "id": "581",
+            "name": "Berliner mit Mandeln",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/21"
+        }
+    }
+}
+```
