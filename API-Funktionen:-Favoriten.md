@@ -2,8 +2,6 @@
 
 ## Meine Favoriten (Benutzer) abrufen
 
-***Noch nicht implementiert***
-
 ### URL
 
 `/api/v1/favorites/users.json`
@@ -19,7 +17,26 @@ n/a
     "status": "OK",
     "messages": [],
     "data": {
-        ***TODO***
+        {
+            "user": {
+                "duration": "13163",
+                "entries": "110",
+                "id": "64876",
+                "name": "twobeers",
+                "points": "865",
+                "url": "http://winterpokal.mtb-news.de/users/view/64876"
+            }
+        },
+        {
+            "user": {
+                "duration": "3190",
+                "entries": "30",
+                "id": "1464",
+                "name": "rob",
+                "points": "197",
+                "url": "http://winterpokal.mtb-news.de/users/view/1464"
+            }
+        }
     }
 }
 ```
