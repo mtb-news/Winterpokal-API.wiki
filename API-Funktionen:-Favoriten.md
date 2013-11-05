@@ -1,5 +1,10 @@
 # API Funktionen: Favoriten
 
+* Meine Favoriten (Benutzer) abrufen
+* Meine Favoriten (Teams) abrufen
+* Favoriten hinzufügen
+* Favoriten entfernen
+
 ## Meine Favoriten (Benutzer) abrufen
 
 ### URL
@@ -90,7 +95,7 @@ n/a
 
 ```javascript
 {
-    "team_id" : 257
+    "team_id" : 1
 }
 ```
 
@@ -122,7 +127,7 @@ n/a
 
 ```javascript
 {
-    "team_id" : 257
+    "team_id" : 1
 }
 ```
 
