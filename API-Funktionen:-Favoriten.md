@@ -86,6 +86,46 @@ n/a
 }
 ```
 
+*oder*
+
+```javascript
+{
+    "team_id" : 257
+}
+```
+
+### Beispielausgabe
+
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {}
+}
+```
+
+## Favoriten entfernen
+
+### URL
+
+`/api/v1/favorites/remove.json`
+
+### POST-Daten
+
+```javascript
+{
+    "user_id" : 257
+}
+```
+
+*oder*
+
+```javascript
+{
+    "team_id" : 257
+}
+```
+
 ### Beispielausgabe
 
 ```javascript
