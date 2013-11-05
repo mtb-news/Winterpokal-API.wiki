@@ -71,3 +71,27 @@ n/a
     ]
 }
 ```
+
+## Favoriten hinzufügen
+
+### URL
+
+`/api/v1/favorites/add.json`
+
+### POST-Daten
+
+```javascript
+{
+    "user_id" : 257
+}
+```
+
+### Beispielausgabe
+
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {}
+}
+```
