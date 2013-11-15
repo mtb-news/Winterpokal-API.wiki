@@ -15,7 +15,7 @@
 
 * `filter`: Filtern nach Sportarten. Gültige Werte: `total`, `radfahren`, `laufen`, `skilanglauf`, `alternative_sportarten`. Defaultwert: `total`.
 * `mode`: Gibt an, ob das Ranking nach Punkten oder nach der Zeit berechnet wird. Sinnvoll nur beim Gesamtranking und beim Ranking der alternativen Sportarten. Mögliche Werte: `points` oder `time`.
-* `limit`: Anzahl der Einträge, welche geliefert werden. Default- und Maximalwert ist `100000`.
+* `limit`: Anzahl der Einträge, welche geliefert werden. Defaultwert ist `100`, Maximalwert ist `100000`.
 * `start`: Platzierung, bei der die Liste beginnen soll. Defaultwert ist `1`.
 
 ### Beispielausgabe
@@ -96,7 +96,7 @@
 
 ### GET-Parameter
 
-* `limit`: Anzahl der Einträge, welche geliefert werden. Default- und Maximalwert ist `100000`.
+* `limit`: Anzahl der Einträge, welche geliefert werden. Defaultwert ist `100`, Maximalwert ist `100000`.
 * `start`: Platzierung, bei der die Liste beginnen soll. Defaultwert ist `1`.
 
 ### Änderungen
