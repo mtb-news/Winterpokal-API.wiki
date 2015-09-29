@@ -17,6 +17,8 @@
 * `mode`: Gibt an, ob das Ranking nach Punkten oder nach der Zeit berechnet wird. Sinnvoll nur beim Gesamtranking und beim Ranking der alternativen Sportarten. Mögliche Werte: `points` oder `time`.
 * `limit`: Anzahl der Einträge, welche geliefert werden. Defaultwert ist `100`, Maximalwert ist `100000`.
 * `start`: Platzierung, bei der die Liste beginnen soll. Defaultwert ist `1`.
+* `strava`: Gibt an, ob das Ranking auf Strava-Einträge eingeschränkt werden soll (`1`). Defaultwert ist `0`.
+* `season`: Saison für welche das Ranking abgerufen werden soll; Format `2013-2014` oder `2014-2015`. Defaultwert ist die aktuelle Saison. Die Daten reichen zurück bis zur Saison `2008-2009`. Das *All Time*-Ranking kann mit dem Wert `all` abgerufen werden.
 
 ### Beispielausgabe
 
@@ -24,67 +26,65 @@
 {
     "status": "OK",
     "messages": [],
-    "data": {
+    "data": [
         {
-    "status": "OK",
-    "messages": [],
-    "data": [{
-        "ranking": {
-            "position": 2113,
-            "preweek": 2113
+            "ranking": {
+                "position": 2113,
+                "preweek": 2113
+            },
+            "user": {
+                "id": "38859",
+                "name": "Michaelmini",
+                "entries": "0",
+                "points": "109",
+                "duration": "1740",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/38859"
+            },
+            "team": {
+                "id": "233",
+                "name": "Luschen Express",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/233"
+            }
         },
-        "user": {
-            "id": "38859",
-            "name": "Michaelmini",
-            "entries": "0",
-            "points": "109",
-            "duration": "1740",
-            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/38859"
+        {
+            "ranking": {
+                "position": 2114,
+                "preweek": 2436
+            },
+            "user": {
+                "id": "257",
+                "name": "rik",
+                "entries": "21",
+                "points": "109",
+                "duration": "3438",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+            },
+            "team": {
+                "id": "386",
+                "name": "Berliner mit Mandeln",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/386"
+            }
         },
-        "team": {
-            "id": "233",
-            "name": "Luschen Express",
-            "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/233"
+        {
+            "ranking": {
+                "position": 2115,
+                "preweek": 2116
+            },
+            "user": {
+                "id": "106134",
+                "name": "Schwitzefiks",
+                "entries": "0",
+                "points": "108",
+                "duration": "2125",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/106134"
+            },
+            "team": {
+                "id": "492",
+                "name": "die \u00dcberheftigen",
+                "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/492"
+            }
         }
-    },
-    {
-        "ranking": {
-            "position": 2114,
-            "preweek": 2436
-        },
-        "user": {
-            "id": "257",
-            "name": "rik",
-            "entries": "21",
-            "points": "109",
-            "duration": "3438",
-            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
-        },
-        "team": {
-            "id": "386",
-            "name": "Berliner mit Mandeln",
-            "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/386"
-        }
-    },
-    {
-        "ranking": {
-            "position": 2115,
-            "preweek": 2116
-        },
-        "user": {
-            "id": "106134",
-            "name": "Schwitzefiks",
-            "entries": "0",
-            "points": "108",
-            "duration": "2125",
-            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/106134"
-        },
-        "team": {
-            "id": "492",
-            "name": "die \u00dcberheftigen",
-            "url": "http:\/\/winterpokal.mtb-news.de\/\/teams\/view\/492"
-        }
-    }]
+    ]
 }
 ```
 
