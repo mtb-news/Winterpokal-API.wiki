@@ -4,6 +4,11 @@ Wir bieten für den Winterpokal auf MTB-News.de und Rennrad-News.de ein HTTP-API
 
 Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge anzulegen.
 
+## Neu in der Saison 2015/2016
+
+* Das Strava-Ranking kann abgerufen werden; es berücksichtigt nur die Einträge, die über den Strava-Import gemacht wurden.
+* Die Rankings der vorherigen Winterpokale können abgerufen werden, zurück bis zur Saison 2008/2009.
+
 ## Projekte welche die API-Funktionen nutzen
 
 * Android-App: https://play.google.com/store/apps/details?id=de.ea.winterpokal
