@@ -64,14 +64,18 @@ n/a
     "messages": [],
     "data": [
         {
-            "id": "215",
-            "name": "ueberheblichewichser",
-            "url": "http://winterpokal.mtb-news.de/teams/view/215"
-        },
+           "team" : {
+                "id": "215",
+                "name": "ueberheblichewichser",
+                "url": "http://winterpokal.mtb-news.de/teams/view/215"
+            }
+        }, 
         {
-            "id": "610",
-            "name": "Bock Auf Ballern!",
-            "url": "http://winterpokal.mtb-news.de/teams/view/610"
+            "team" : {
+                "id": "610",
+                "name": "Bock Auf Ballern!",
+                "url": "http://winterpokal.mtb-news.de/teams/view/610"
+            }
         }
     ]
 }
