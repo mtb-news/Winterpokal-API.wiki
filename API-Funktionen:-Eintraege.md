@@ -238,6 +238,8 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 
 ## Neueste Einträge abrufen
 
+Hinweis: Es werden nur Einträge der laufenden Saison geliefert.
+
 ### URL
 
 `/api/v1/entries/recent.json`
