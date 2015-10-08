@@ -171,6 +171,8 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 
 ## Einträge eines bestimmten Teams abrufen
 
+Hinweis: Da es Teams nur für die aktuelle Saison gibt, werden auch nur Einträge der laufenden Saison geliefert.
+
 ### URL
 
 `/api/v1/entries/team/<TEAMID>.json`
