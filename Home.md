@@ -12,6 +12,7 @@ Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge a
 
 ## Projekte welche die API-Funktionen nutzen
 
+* iOS-App (Rennrad-News.de): https://itunes.apple.com/de/app/winterpokal/id961710293
 * Android-App: https://play.google.com/store/apps/details?id=de.ea.winterpokal
 * Windows-App: http://www.redrockracers.de/
 * Windows 8-App: http://www.windowsphone.com/en-us/store/app/winterpokal-rennrad-news/ab077285-de31-45be-af72-e06e84cc8a6f
