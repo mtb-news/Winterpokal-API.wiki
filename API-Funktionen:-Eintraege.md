@@ -113,7 +113,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
 ### GET-Parameter
 
 * `limit` - Anzahl der Einträge begrenzen (Default: alle Einträge)
-* `season`: Saison für welche die Einträge abgerufen werden sollen; Format `2013-2014` oder `2014-2015`. Defaultwert ist die aktuelle Saison. Die Daten reichen zurück bis zur Saison `2008-2009`. Die Einträge aller Saisons können mit dem Wert `all` abgerufen werden.
+* `season`: Saison für welche die Einträge abgerufen werden sollen; Format `2013-2014` oder `2014-2015`. Defaultwert ist die aktuelle Saison. Die Daten reichen zurück bis zur Saison `2008-2009`. Die Einträge aller Saisons können mit dem Wert `all` abgerufen werden. **Achtung:** Je nach Trainings-Fleißigkeit des Users kann die Response recht groß werden…
 
 ### Beispielausgabe
 
