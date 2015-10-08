@@ -8,6 +8,7 @@ Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge a
 
 * Das Strava-Ranking kann abgerufen werden; es berücksichtigt nur die Einträge, die über den Strava-Import gemacht wurden.
 * Die Rankings der vorherigen Winterpokale können abgerufen werden, zurück bis zur Saison 2008/2009.
+* Die Einträge der vorherigen Winterpokale können abgerufen werden, zurück bis zur Saison 2008/2009.
 * In der Dokumentation der Team-Favoriten-Abfrage wurde ein Fehler in der Beschreibung des Response-Formats behoben.
 
 ## Projekte welche die API-Funktionen nutzen
