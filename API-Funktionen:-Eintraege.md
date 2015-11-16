@@ -83,8 +83,9 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "category": "Radfahren",
             "date": "2011-03-13",
             "description": "",
-            "duration": "110",
-            "points": "7",
+            "duration": 110,
+            "distance": 39000,
+            "points": 7,
             "created": "2011-03-14 08:16:15"
         },
         "category": {
@@ -128,8 +129,9 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "category": "Radfahren",
             "date": "2011-03-13",
             "description": "",
-            "duration": "110",
-            "points": "7",
+            "duration": 110,
+            "distance": 39000,
+            "points": 7,
             "created": "2011-03-14 08:16:15"
         },
         "category": {
@@ -151,8 +153,9 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "category": "Alternative Sportarten",
             "date": "2011-03-06",
             "description": "",
-            "duration": "480",
-            "points": "2",
+            "duration": 480,
+            "distance": null,
+            "points": 2,
             "created": "2011-03-14 08:16:00"
         },
         "category": {
@@ -197,8 +200,9 @@ Hinweis: Da es Teams nur für die aktuelle Saison gibt, werden auch nur Einträg
             "category": "Radfahren",
             "date": "2011-03-13",
             "description": "",
-            "duration": "110",
-            "points": "7",
+            "duration": 110,
+            "distance": 39000,
+            "points": 7,
             "created": "2011-03-14 08:16:15"
         },
         "category": {
@@ -220,8 +224,9 @@ Hinweis: Da es Teams nur für die aktuelle Saison gibt, werden auch nur Einträg
             "category": "Alternative Sportarten",
             "date": "2011-03-06",
             "description": "",
-            "duration": "480",
-            "points": "2",
+            "duration": 480,
+            "distance": null,
+            "points": 2,
             "created": "2011-03-14 08:16:00"
         },
         "category": {
@@ -264,8 +269,9 @@ Hinweis: Es werden nur Einträge der laufenden Saison geliefert.
             "category": "Radfahren",
             "date": "2011-03-13",
             "description": "",
-            "duration": "110",
-            "points": "7",
+            "duration": 110,
+            "distance": 39000,
+            "points": 7,
             "created": "2011-03-14 08:16:15"
         },
         "category": {
@@ -287,8 +293,9 @@ Hinweis: Es werden nur Einträge der laufenden Saison geliefert.
             "category": "Alternative Sportarten",
             "date": "2011-03-06",
             "description": "",
-            "duration": "480",
-            "points": "2",
+            "duration": 480,
+            "distance": null,
+            "points": 2,
             "created": "2011-03-14 08:16:00"
         },
         "category": {
@@ -331,8 +338,9 @@ Hinweis: es wird die ID des Eintrags benötigt. Diese ist in allen Eintrags-Date
             "category": "Radfahren",
             "date": "2011-03-13",
             "description": "",
-            "duration": "110",
-            "points": "7",
+            "duration": 110,
+            "distance": 39000,
+            "points": 7,
             "created": "2011-03-14 08:16:15"
         },
         "category": {
