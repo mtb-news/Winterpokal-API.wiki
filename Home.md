@@ -8,6 +8,7 @@ Letzte Aktualisierung: 2015-10-08
 
 ## Neu in der Saison 2015/2016
 
+* **2015-11-16**: Unterstützung für die Distanz von Einträgen
 * Das Strava-Ranking kann abgerufen werden; es berücksichtigt nur die Einträge, die über den Strava-Import gemacht wurden.
 * Die Rankings der vorherigen Winterpokale können abgerufen werden, zurück bis zur Saison 2008/2009.
 * Die Einträge der vorherigen Winterpokale können abgerufen werden, zurück bis zur Saison 2008/2009.
