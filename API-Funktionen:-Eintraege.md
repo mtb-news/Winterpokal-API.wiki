@@ -4,6 +4,7 @@
 * Neueste Einträge auslesen
 * Einträge eines Users auslesen
 * Meine Einträge auslesen
+* Einzelnen Eintrag auslesen
 
 ## Neuen Eintrag erstellen
 
@@ -303,5 +304,49 @@ Hinweis: Es werden nur Einträge der laufenden Saison geliefert.
             "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
         }
     }]
+}
+```
+
+## Einzelnen Eintrag auslesen
+
+Hinweis: es wird die ID des Eintrags benötigt. Diese ist in allen Eintrags-Datensätzen enthalten und wird auch beim Hinzufügen eines Eintrags als Rückgabe geliefert.
+
+### URL
+
+`/api/v1/entry/<ID>.json`
+
+### GET-Parameter
+
+* *keine*
+
+### Beispielausgabe
+
+```javascript
+{
+    "status": "OK",
+    "messages": [],
+    "data": {
+        "entry": {
+            "id": "169943",
+            "category": "Radfahren",
+            "date": "2011-03-13",
+            "description": "",
+            "duration": "110",
+            "points": "7",
+            "created": "2011-03-14 08:16:15"
+        },
+        "category": {
+            "id": "radfahren",
+            "title": "Radfahren"
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "11",
+            "points": "39",
+            "duration": "2238",
+            "url": "http:\/\/winterpokal.mtb-news.de\/\/users\/view\/257"
+        }
+    }
 }
 ```
