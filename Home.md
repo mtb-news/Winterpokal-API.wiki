@@ -4,7 +4,11 @@ Wir bieten für den Winterpokal auf MTB-News.de und Rennrad-News.de ein HTTP-API
 
 Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge anzulegen.
 
-Letzte Aktualisierung: 2015-10-08
+Letzte Aktualisierung: 2016-10-11
+
+## Neu in der Saison 2017/2017
+
+* **2016-10-11**: Unterstützung für das `nightride`-Flag von Einträgen
 
 ## Neu in der Saison 2015/2016
 
