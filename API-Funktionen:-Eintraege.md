@@ -20,6 +20,7 @@
     "date": "2011-11-07",
     "duration": 120,
     "distance": 47230,
+    "nightride": true,
     "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit."
 }
 ```
@@ -30,6 +31,7 @@ Gültige Werte:
 * ***date***: `YYYY-MM-DD`, z. B. `2011-11-07`. Wertebereich siehe [Regeln](http://winterpokal.mtb-news.de/pages/rules)
 * ***duration***: Dauer in Minuten, ganzzahlig zwischen `0` und `1440`
 * ***distance***: Distanz in Metern, ganzzahlig; `null` für Einträge ohne Distanz (oder *distance*-Property einfach weglassen)
+* ***nightride***: Handelt es sich um einen Nightride? `true` oder `false` (optional, kann weggelassen werden)
 * ***description***: Freitext-Beschreibungsfeld, maximal 250 Zeichen
 
 ### Beispielausgabe
@@ -87,6 +89,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "description": "",
             "duration": 110,
             "distance": 39000,
+            "nightride": false,
             "points": 7,
             "created": "2011-03-14 08:16:15"
         },
@@ -133,6 +136,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "description": "",
             "duration": 110,
             "distance": 39000,
+            "nightride": true,
             "points": 7,
             "created": "2011-03-14 08:16:15"
         },
@@ -157,6 +161,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "description": "",
             "duration": 480,
             "distance": null,
+            "nightride": false,
             "points": 2,
             "created": "2011-03-14 08:16:00"
         },
@@ -204,6 +209,7 @@ Hinweis: Da es Teams nur für die aktuelle Saison gibt, werden auch nur Einträg
             "description": "",
             "duration": 110,
             "distance": 39000,
+            "nightride": true,
             "points": 7,
             "created": "2011-03-14 08:16:15"
         },
@@ -228,6 +234,7 @@ Hinweis: Da es Teams nur für die aktuelle Saison gibt, werden auch nur Einträg
             "description": "",
             "duration": 480,
             "distance": null,
+            "nightride": false,
             "points": 2,
             "created": "2011-03-14 08:16:00"
         },
@@ -273,6 +280,7 @@ Hinweis: Es werden nur Einträge der laufenden Saison geliefert.
             "description": "",
             "duration": 110,
             "distance": 39000,
+            "nightride": true,
             "points": 7,
             "created": "2011-03-14 08:16:15"
         },
@@ -297,6 +305,7 @@ Hinweis: Es werden nur Einträge der laufenden Saison geliefert.
             "description": "",
             "duration": 480,
             "distance": null,
+            "nightride": false,
             "points": 2,
             "created": "2011-03-14 08:16:00"
         },
@@ -342,6 +351,7 @@ Hinweis: es wird die ID des Eintrags benötigt. Diese ist in allen Eintrags-Date
             "description": "",
             "duration": 110,
             "distance": 39000,
+            "nightride": true,
             "points": 7,
             "created": "2011-03-14 08:16:15"
         },
