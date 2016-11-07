@@ -8,6 +8,7 @@ Letzte Aktualisierung: 2016-10-11
 
 ## Neu in der Saison 2017/2017
 
+* **2016-11-07**: Nach dem Hinzufügen eines Eintrags werden die kompletten Daten des Eintrags sowie die aktualisierten Benutzerdaten zurückgeliefert
 * **2016-10-11**: Unterstützung für das `nightride`-Flag von Einträgen
 
 ## Neu in der Saison 2015/2016
