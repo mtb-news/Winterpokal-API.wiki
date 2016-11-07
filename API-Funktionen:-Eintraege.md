@@ -17,7 +17,7 @@
 ```javascript
 {
     "category": "radfahren",
-    "date": "2011-11-07",
+    "date": "2016-11-07",
     "duration": 120,
     "distance": 47230,
     "nightride": true,
@@ -36,7 +36,7 @@ Gültige Werte:
 
 ### Beispielausgabe
 
-Im Response wird die ID des erzeugten Eintrags geliefert.
+Im Response wird der neu erzeugte Eintrag sowie die aktualisierten Daten des Benutzers geliefert:
 
 ```javascript
 {
@@ -44,7 +44,27 @@ Im Response wird die ID des erzeugten Eintrags geliefert.
     "messages": [],
     "data": {
         "entry": {
-            "id": 2462383
+            "id": "1398600",
+            "category": "Radfahren",
+            "date": "2016-11-07",
+            "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+            "duration": 120,
+            "distance": 120,
+            "nightride": false,
+            "points": 8,
+            "created": "2016-11-07 15:42:03"
+        },
+        "category": {
+            "id": "radfahren",
+            "title": "Radfahren"
+        },
+        "user": {
+            "id": "257",
+            "name": "rik",
+            "entries": "20",
+            "points": "189",
+            "duration": "2929",
+            "url": "http:\/\/winterpokal-vm.mtb-news.de:8080\/users\/view\/257"
         }
     }
 }
