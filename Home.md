@@ -6,7 +6,7 @@ Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge a
 
 Letzte Aktualisierung: 2016-10-11
 
-## Neu in der Saison 2017/2017
+## Neu in der Saison 2016/2017
 
 * **2016-11-07**: Nach dem Hinzufügen eines Eintrags werden die kompletten Daten des Eintrags sowie die aktualisierten Benutzerdaten zurückgeliefert
 * **2016-10-11**: Unterstützung für das `nightride`-Flag von Einträgen
@@ -51,7 +51,7 @@ Das Token ist ein 36 Zeichen langer String, welcher einen Benutzer eindeutig ide
 
 Das Token ist mit der gleichen Vorsicht wie ein Password zu behandeln.
 
-Die API-Tokens können hier verwaltet werden: http://winterpokal.mtb-news.de/api-keys oder http://winterpokal.rennrad-news.de/api-keys
+Die API-Tokens können hier verwaltet werden: https://winterpokal.mtb-news.de/api-keys oder https://winterpokal.rennrad-news.de/api-keys
 
 Es ist möglich, die Tokens eines Users auch per [speziellem API-Request](https://github.com/mtb-news/Winterpokal-API/wiki/API-Funktionen:-Zugriff-auf-API-Keys) abzurufen. Dazu muss der Client sich mit Benutzername oder E-Mail-Adresse sowie dem Kennwort authentifizieren.
 
