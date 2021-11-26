@@ -4,7 +4,12 @@ Wir bieten für den Winterpokal auf MTB-News.de und Rennrad-News.de ein HTTP-API
 
 Es ist damit möglich, Daten aus dem Winterpokal auszulesen und neue Einträge anzulegen.
 
-Letzte Aktualisierung: 2016-10-11
+Letzte Aktualisierung: 2021-11-26
+
+## Neu in der Saison 2021/2022
+
+* **2021-11-01**: Neu: Unterstützung für das `commute`-Flag von Einträgen
+* **2021-11-01**: Neu: Unterstützung für die neue Kategorie `schwimmen`
 
 ## Neu in der Saison 2016/2017
 
