@@ -118,7 +118,7 @@ Die API liefert die Daten im JSON-Format. POST-Daten an die API werden ebenfalls
 
 ## URLs
 
-**Info:** Der Winterpokal auf rennrad-news.de bietet die selben API-Funktionen. In den URLs muss lediglich `mtb-news.de` durch `rennrad-news.de` ersetzt werden.
+**Info:** Der Winterpokal auf rennrad-news.de bietet die selben API-Funktionen. In den URLs muss lediglich `mtb-news.de` durch `rennrad-news.de` ersetzt werden. Analog gilt das für emtb-news.de.
 
 **Info:** Die API-Funktionen sind mit HTTP und HTTPS erreichbar. HTTPS ist zu bevorzugen.
 
