@@ -21,17 +21,19 @@
     "duration": 120,
     "distance": 47230,
     "nightride": true,
+    "commute": true,
     "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit."
 }
 ```
 
 Gültige Werte:
 
-* ***category***: `radfahren`, `laufen`, `skilanglauf`, `alternative_sportarten`
+* ***category***: `radfahren`, `laufen`, `skilanglauf`, `alternative_sportarten`, `schwimmen`
 * ***date***: `YYYY-MM-DD`, z. B. `2011-11-07`. Wertebereich siehe [Regeln](http://winterpokal.mtb-news.de/pages/rules)
 * ***duration***: Dauer in Minuten, ganzzahlig zwischen `0` und `1440`
 * ***distance***: Distanz in Metern, ganzzahlig; `null` für Einträge ohne Distanz (oder *distance*-Property einfach weglassen)
 * ***nightride***: Handelt es sich um einen Nightride? `true` oder `false` (optional, kann weggelassen werden)
+* ***commute***: Handelt es sich um einen Weg zur Arbeit/von der Arbeit nach Hause ("Commuting", "Pendeln")? `true` oder `false` (optional, kann weggelassen werden)
 * ***description***: Freitext-Beschreibungsfeld, maximal 250 Zeichen
 
 ### Beispielausgabe
@@ -50,7 +52,8 @@ Im Response wird der neu erzeugte Eintrag sowie die aktualisierten Daten des Ben
             "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
             "duration": 120,
             "distance": 120,
-            "nightride": false,
+            "nightride": true,
+            "commute": true
             "points": 8,
             "created": "2016-11-07 15:42:03"
         },
@@ -110,6 +113,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "duration": 110,
             "distance": 39000,
             "nightride": false,
+            "commute": true,
             "points": 7,
             "created": "2011-03-14 08:16:15"
         },
@@ -157,6 +161,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "duration": 110,
             "distance": 39000,
             "nightride": true,
+            "commute": true,
             "points": 7,
             "created": "2011-03-14 08:16:15"
         },
@@ -182,6 +187,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "duration": 480,
             "distance": null,
             "nightride": false,
+            "commute": false,
             "points": 2,
             "created": "2011-03-14 08:16:00"
         },
@@ -230,6 +236,7 @@ Hinweis: Da es Teams nur für die aktuelle Saison gibt, werden auch nur Einträg
             "duration": 110,
             "distance": 39000,
             "nightride": true,
+            "commute": false,
             "points": 7,
             "created": "2011-03-14 08:16:15"
         },
@@ -255,6 +262,7 @@ Hinweis: Da es Teams nur für die aktuelle Saison gibt, werden auch nur Einträg
             "duration": 480,
             "distance": null,
             "nightride": false,
+            "commute": false,
             "points": 2,
             "created": "2011-03-14 08:16:00"
         },
@@ -301,6 +309,7 @@ Hinweis: Es werden nur Einträge der laufenden Saison geliefert.
             "duration": 110,
             "distance": 39000,
             "nightride": true,
+            "commute": false,
             "points": 7,
             "created": "2011-03-14 08:16:15"
         },
@@ -326,6 +335,7 @@ Hinweis: Es werden nur Einträge der laufenden Saison geliefert.
             "duration": 480,
             "distance": null,
             "nightride": false,
+            "commute": false,
             "points": 2,
             "created": "2011-03-14 08:16:00"
         },
@@ -372,6 +382,7 @@ Hinweis: es wird die ID des Eintrags benötigt. Diese ist in allen Eintrags-Date
             "duration": 110,
             "distance": 39000,
             "nightride": true,
+            "commute": true,
             "points": 7,
             "created": "2011-03-14 08:16:15"
         },
