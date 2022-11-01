@@ -20,6 +20,7 @@
     "date": "2016-11-07",
     "duration": 120,
     "distance": 47230,
+    "elevation_gain": 720,
     "nightride": true,
     "commute": true,
     "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit."
@@ -32,6 +33,7 @@ Gültige Werte:
 * ***date***: `YYYY-MM-DD`, z. B. `2011-11-07`. Wertebereich siehe [Regeln](http://winterpokal.mtb-news.de/pages/rules)
 * ***duration***: Dauer in Minuten, ganzzahlig zwischen `0` und `1440`
 * ***distance***: Distanz in Metern, ganzzahlig; `null` für Einträge ohne Distanz (oder *distance*-Property einfach weglassen)
+* ***elevation_gain***: Höhenmeter in Metern, ganzzahlig; `null` für Einträge ohne Höhenmeter (oder *elevation_gain*-Property einfach weglassen)
 * ***nightride***: Handelt es sich um einen Nightride? `true` oder `false` (optional, kann weggelassen werden)
 * ***commute***: Handelt es sich um einen Weg zur Arbeit/von der Arbeit nach Hause ("Commuting", "Pendeln")? `true` oder `false` (optional, kann weggelassen werden)
 * ***description***: Freitext-Beschreibungsfeld, maximal 250 Zeichen
@@ -52,6 +54,7 @@ Im Response wird der neu erzeugte Eintrag sowie die aktualisierten Daten des Ben
             "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
             "duration": 120,
             "distance": 120,
+            "elevation_gain": 720,
             "nightride": true,
             "commute": true
             "points": 8,
@@ -111,6 +114,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "date": "2011-03-13",
             "description": "",
             "duration": 110,
+            "elevation_gain": 420,
             "distance": 39000,
             "nightride": false,
             "commute": true,
@@ -160,6 +164,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "description": "",
             "duration": 110,
             "distance": 39000,
+            "elevation_gain": 420,
             "nightride": true,
             "commute": true,
             "points": 7,
@@ -186,6 +191,7 @@ Wenn die Daten des Eintrags ungültig sind, steht im Feld ***status*** der Wert 
             "description": "",
             "duration": 480,
             "distance": null,
+            "elevation_gain": null,
             "nightride": false,
             "commute": false,
             "points": 2,
