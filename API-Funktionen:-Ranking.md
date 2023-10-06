@@ -19,6 +19,7 @@
 * `start`: Platzierung, bei der die Liste beginnen soll. Defaultwert ist `1`.
 * `strava`: Gibt an, ob das Ranking auf Strava-Einträge eingeschränkt werden soll (`1`). Defaultwert ist `0`.
 * `season`: Saison für welche das Ranking abgerufen werden soll; Format `2013-2014` oder `2014-2015`. Defaultwert ist die aktuelle Saison. Die Daten reichen zurück bis zur Saison `2006-2007` (MTB-News.de), 2008-2009 (Rennrad-News.de) sowie 2019-2020 (eMTB-News.de). Das *All Time*-Ranking kann mit dem Wert `all` abgerufen werden.
+* `day`: Tagesranking erstellen für diesen Tag; Format `YYYY-MM-DD`, z. B. `2023-11-01`. Falls `season` ebenfalls angegeben ist, müssen beide Werte zueinander passen, sonst wird ein leeres Ranking geliefert.
 
 ### Beispielausgabe
 
